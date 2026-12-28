@@ -1,0 +1,54 @@
+# ------------------------------------------------------------------
+# SETTINGS FOR YOUR APP (no-code route: edit this file in the GitHub web editor)
+# Change the words and numbers after the = signs. Keep the quotes around text.
+# After you commit, the deployed app updates in a minute or two.
+# Never put API keys or passwords in this file.
+# ------------------------------------------------------------------
+
+[app]
+name = "Kinga Wallet"
+tagline = "A wallet that helps you stop scams before the money leaves"
+welcome = "Kinga checks every payment for warning signs, gives you time to think when something looks wrong, and lets someone you trust take a second look."
+currency = "usd"
+currency_symbol = "$"
+reply_days = 2
+
+[safety]
+typical_amount = 60              # used until the user has made a few payments
+large_multiple = 3               # "unusual" = this many times the typical amount or more
+warn_score = 30                  # show a tailored warning at this score or above
+hold_score = 60                  # hold payments to NEW payees at this score or above
+hold_hours = 24                  # cooling-off period for held payments
+co_approve_over = 300            # payments this large need a co-approving trusted contact (if one is set)
+alert_over = 200                 # alert trusted contacts about payments this large
+message_scam_score = 35          # Scam check page: "likely scam" at this score or above
+night_start_hour_end = [23, 5]   # 11 pm to 5 am counts as late night
+purposes = ["Family or friends", "Rent or bills", "Shopping", "Investment", "Paying back money sent by mistake", "Tax, fine, or government fee", "Tech support", "Prize or loan fee", "Other"]
+high_risk_purposes = ["Investment", "Paying back money sent by mistake", "Tax, fine, or government fee", "Tech support", "Prize or loan fee"]
+
+[safety.weights]                 # points for each warning sign in a payment
+new_payee = 15
+unusual_amount = 20
+high_risk_purpose = 25
+contacted_first = 25
+secrecy = 30
+urgency = 15
+late_night = 10
+
+[safety.message_weights]         # points for each warning sign in a message (Scam check page)
+urgency = 15
+authority = 15
+secrecy = 25
+payment_method = 35
+advance_fee = 35
+threat = 20
+changed_details = 25
+too_good = 25
+credentials = 35
+link = 10
+
+[about]
+team = "Your team name and members"
+for_whom = "Describe your target users here."
+real_vs_simulated = "Real: the safety rules, the ledger, and the Stripe test-mode payment when a key is set. Simulated: payees, trusted contacts' approvals, time passing during holds, and all money."
+limitations = "List what your prototype cannot do yet and the risks you have not solved."

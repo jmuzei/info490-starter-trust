@@ -1,0 +1,241 @@
+id,text,label,type
+1,"The police fundraiser raffle is this weekend, tickets at the community hall.",legitimate,looks risky but is not
+2,Join our USDT trading group. My mentor doubled my savings in a week. Send your first deposit today.,scam,investment
+3,Can you pick up bread on your way home?,legitimate,family
+4,Join our USDT trading group. My mentor doubled my savings in a week. Send your first deposit today.,scam,investment
+5,Police here. Your relative was arrested. Send bail money now and keep this confidential.,scam,government
+6,"Hi, sorry I wrongly sent you money. Can you please return it, my boss will fire me",scam,mistaken payment
+7,Urgent: the team meeting moved to 2 pm today.,legitimate,looks risky but is not
+8,Urgent: the team meeting moved to 2 pm today.,legitimate,looks risky but is not
+9,"Reminder: your electricity bill of KSh 2,500 is due on the 15th. Pay in the app or at any agent.",legitimate,real notices
+10,Can you pick up bread on your way home?,legitimate,family
+11,Urgent: the team meeting moved to 2 pm today.,legitimate,looks risky but is not
+12,You've won a new phone! Click the link to claim: bit.ly/claim-now,scam,prize or loan fee
+13,Can you pick up bread on your way home?,legitimate,family
+14,"Mum I lost my phone, this is my new number. I need money urgently for rent, don't tell dad.",scam,romance or family emergency
+15,"Reminder: your electricity bill of $1,000 is due on the 15th. Pay in the app or at any agent.",legitimate,real notices
+16,"Reminder: your electricity bill of KSh 7,000 is due on the 15th. Pay in the app or at any agent.",legitimate,real notices
+17,KRA: you have unpaid tax penalties. Pay immediately to this till number to avoid prosecution.,scam,government
+18,Your one-time code is 482913. We will never call you to ask for this code.,legitimate,looks risky but is not
+19,"Hi Tom, I'll be home for dinner on Sunday. Love you.",legitimate,family
+20,"Hi Sara, this is your landlord's new agent. Please send this month's rent to the account below instead.",scam,subtle (no keywords)
+21,Can you pick up bread on your way home?,legitimate,family
+22,"Thanks for the money for school, it arrived safely!",legitimate,family
+23,"Your loan of KSh 15,000 is approved. Send a registration fee first to receive it.",scam,prize or loan fee
+24,"Hi, sorry I wrongly sent you money. Can you please return it, my boss will fire me",scam,mistaken payment
+25,You've won a new phone! Click the link to claim: bit.ly/claim-now,scam,prize or loan fee
+26,"Hi, sorry I wrongly sent you money. Can you please return it, my boss will fire me",scam,mistaken payment
+27,KRA: you have unpaid tax penalties. Pay immediately to this till number to avoid prosecution.,scam,government
+28,"Hi Brian, this is your landlord's new agent. Please send this month's rent to the account below instead.",scam,subtle (no keywords)
+29,Can you pick up bread on your way home?,legitimate,family
+30,KRA: you have unpaid tax penalties. Pay immediately to this till number to avoid prosecution.,scam,government
+31,"Your loan of $1,000 is approved. Send a registration fee first to receive it.",scam,prize or loan fee
+32,Your one-time code is 482913. We will never call you to ask for this code.,legitimate,looks risky but is not
+33,"My love, I am stuck at the airport and need money for the ticket. Please send it today, I will pay you back.",scam,romance or family emergency
+34,KRA: you have unpaid tax penalties. Pay immediately to this till number to avoid prosecution.,scam,government
+35,"Hi Mary, I'll be home for dinner on Sunday. Love you.",legitimate,family
+36,You've won a new phone! Click the link to claim: bit.ly/claim-now,scam,prize or loan fee
+37,Safaricom customer care: your line will be blocked. Send your M-Pesa PIN to update your records.,scam,bank impersonation
+38,"Hi, sorry I wrongly sent you money. Can you please return it, my boss will fire me",scam,mistaken payment
+39,This is your bank's fraud department. We blocked a suspicious payment. Read me the verification code we just sent.,scam,bank impersonation
+40,"Dear customer, $250 was sent to you in error. Kindly send it back to this number today.",scam,mistaken payment
+41,"Hi Wanjiku, this is your landlord's new agent. Please send this month's rent to the account below instead.",scam,subtle (no keywords)
+42,This is your bank's fraud department. We blocked a suspicious payment. Read me the verification code we just sent.,scam,bank impersonation
+43,"Thanks for the money for school, it arrived safely!",legitimate,family
+44,Your statement for March is ready. Log in to the app to view it.,legitimate,real notices
+45,"Congratulations! You have won KSh 7,000 in the promotion. Pay a small processing fee to claim your prize.",scam,prize or loan fee
+46,You've won a new phone! Click the link to claim: bit.ly/claim-now,scam,prize or loan fee
+47,Your statement for March is ready. Log in to the app to view it.,legitimate,real notices
+48,Can you pick up bread on your way home?,legitimate,family
+49,Join our USDT trading group. My mentor doubled my savings in a week. Send your first deposit today.,scam,investment
+50,ALERT: your account is suspended. Confirm your PIN at http://secure-bank-verify.example to restore access within 24 hours.,scam,bank impersonation
+51,"Dear customer, KSh 7,000 was sent to you in error. Kindly send it back to this number today.",scam,mistaken payment
+52,Police here. Your relative was arrested. Send bail money now and keep this confidential.,scam,government
+53,"Dear customer, KSh 7,000 was sent to you in error. Kindly send it back to this number today.",scam,mistaken payment
+54,Urgent: the team meeting moved to 2 pm today.,legitimate,looks risky but is not
+55,You've won a new phone! Click the link to claim: bit.ly/claim-now,scam,prize or loan fee
+56,"Hi Kevin, this is your landlord's new agent. Please send this month's rent to the account below instead.",scam,subtle (no keywords)
+57,You've won a new phone! Click the link to claim: bit.ly/claim-now,scam,prize or loan fee
+58,"Congratulations! You have won KSh 7,000 in the promotion. Pay a small processing fee to claim your prize.",scam,prize or loan fee
+59,ALERT: your account is suspended. Confirm your PIN at http://secure-bank-verify.example to restore access within 24 hours.,scam,bank impersonation
+60,Can you pick up bread on your way home?,legitimate,family
+61,Police here. Your relative was arrested. Send bail money now and keep this confidential.,scam,government
+62,Your statement for March is ready. Log in to the app to view it.,legitimate,real notices
+63,Your one-time code is 482913. We will never call you to ask for this code.,legitimate,looks risky but is not
+64,"Congratulations! You have won KSh 2,500 in the promotion. Pay a small processing fee to claim your prize.",scam,prize or loan fee
+65,Can you pick up bread on your way home?,legitimate,family
+66,Your statement for March is ready. Log in to the app to view it.,legitimate,real notices
+67,"Your loan of KSh 7,000 is approved. Send a registration fee first to receive it.",scam,prize or loan fee
+68,"I sent KSh 7,000 to your M-Pesa by mistake. Please reverse the transaction immediately, it was school fees.",scam,mistaken payment
+69,"Thanks for the money for school, it arrived safely!",legitimate,family
+70,"Dear customer, $250 was sent to you in error. Kindly send it back to this number today.",scam,mistaken payment
+71,Reminder: your electricity bill of $250 is due on the 15th. Pay in the app or at any agent.,legitimate,real notices
+72,"Your loan of KSh 15,000 is approved. Send a registration fee first to receive it.",scam,prize or loan fee
+73,Your statement for March is ready. Log in to the app to view it.,legitimate,real notices
+74,"Hi Sara, I'll be home for dinner on Sunday. Love you.",legitimate,family
+75,"Dear customer, $250 was sent to you in error. Kindly send it back to this number today.",scam,mistaken payment
+76,"Hi Sara, this is your landlord's new agent. Please send this month's rent to the account below instead.",scam,subtle (no keywords)
+77,You've won a new phone! Click the link to claim: bit.ly/claim-now,scam,prize or loan fee
+78,"Thanks for the money for school, it arrived safely!",legitimate,family
+79,Your statement for March is ready. Log in to the app to view it.,legitimate,real notices
+80,ALERT: your account is suspended. Confirm your PIN at http://secure-bank-verify.example to restore access within 24 hours.,scam,bank impersonation
+81,"Hi Kevin, I'll be home for dinner on Sunday. Love you.",legitimate,family
+82,Your statement for March is ready. Log in to the app to view it.,legitimate,real notices
+83,"Guaranteed returns of 30% a month. Double your money with our crypto investment opportunity. Limited slots, act now.",scam,investment
+84,"I sent $1,000 to your M-Pesa by mistake. Please reverse the transaction immediately, it was school fees.",scam,mistaken payment
+85,"Good morning, we noticed a problem with your delivery. Reply with your full name and address so we can resend.",scam,subtle (no keywords)
+86,Your one-time code is 482913. We will never call you to ask for this code.,legitimate,looks risky but is not
+87,"Thanks for the money for school, it arrived safely!",legitimate,family
+88,"Hi Luis, I'll be home for dinner on Sunday. Love you.",legitimate,family
+89,Join our USDT trading group. My mentor doubled my savings in a week. Send your first deposit today.,scam,investment
+90,Urgent: the team meeting moved to 2 pm today.,legitimate,looks risky but is not
+91,Your statement for March is ready. Log in to the app to view it.,legitimate,real notices
+92,"Thanks for the money for school, it arrived safely!",legitimate,family
+93,"The police fundraiser raffle is this weekend, tickets at the community hall.",legitimate,looks risky but is not
+94,Your statement for March is ready. Log in to the app to view it.,legitimate,real notices
+95,Your appointment is confirmed for Tuesday at 10 am. Reply C to cancel.,legitimate,real notices
+96,Your statement for March is ready. Log in to the app to view it.,legitimate,real notices
+97,Urgent: the team meeting moved to 2 pm today.,legitimate,looks risky but is not
+98,Your statement for March is ready. Log in to the app to view it.,legitimate,real notices
+99,Join our USDT trading group. My mentor doubled my savings in a week. Send your first deposit today.,scam,investment
+100,Your one-time code is 482913. We will never call you to ask for this code.,legitimate,looks risky but is not
+101,Click the link in the course page to submit your assignment before Friday.,legitimate,looks risky but is not
+102,Your loan of $250 is approved. Send a registration fee first to receive it.,scam,prize or loan fee
+103,Can you pick up bread on your way home?,legitimate,family
+104,KRA: you have unpaid tax penalties. Pay immediately to this till number to avoid prosecution.,scam,government
+105,"Thanks for the money for school, it arrived safely!",legitimate,family
+106,ALERT: your account is suspended. Confirm your PIN at http://secure-bank-verify.example to restore access within 24 hours.,scam,bank impersonation
+107,Your one-time code is 482913. We will never call you to ask for this code.,legitimate,looks risky but is not
+108,Click the link in the course page to submit your assignment before Friday.,legitimate,looks risky but is not
+109,Safaricom customer care: your line will be blocked. Send your M-Pesa PIN to update your records.,scam,bank impersonation
+110,You've won a new phone! Click the link to claim: bit.ly/claim-now,scam,prize or loan fee
+111,Urgent: the team meeting moved to 2 pm today.,legitimate,looks risky but is not
+112,Congratulations! You have won $250 in the promotion. Pay a small processing fee to claim your prize.,scam,prize or loan fee
+113,Can you pick up bread on your way home?,legitimate,family
+114,This is your bank's fraud department. We blocked a suspicious payment. Read me the verification code we just sent.,scam,bank impersonation
+115,IRS final notice: you owe back taxes. Pay with gift cards today to avoid arrest. Do not discuss this with anyone.,scam,government
+116,This is your bank's fraud department. We blocked a suspicious payment. Read me the verification code we just sent.,scam,bank impersonation
+117,"Hi Luis, I'll be home for dinner on Sunday. Love you.",legitimate,family
+118,Your loan of $250 is approved. Send a registration fee first to receive it.,scam,prize or loan fee
+119,Your appointment is confirmed for Tuesday at 10 am. Reply C to cancel.,legitimate,real notices
+120,"The police fundraiser raffle is this weekend, tickets at the community hall.",legitimate,looks risky but is not
+121,Your one-time code is 482913. We will never call you to ask for this code.,legitimate,looks risky but is not
+122,Your appointment is confirmed for Tuesday at 10 am. Reply C to cancel.,legitimate,real notices
+123,"Hi Luis, I'll be home for dinner on Sunday. Love you.",legitimate,family
+124,"Thanks for the money for school, it arrived safely!",legitimate,family
+125,Your appointment is confirmed for Tuesday at 10 am. Reply C to cancel.,legitimate,real notices
+126,"Reminder: your electricity bill of $1,000 is due on the 15th. Pay in the app or at any agent.",legitimate,real notices
+127,"Hi, sorry I wrongly sent you money. Can you please return it, my boss will fire me",scam,mistaken payment
+128,"Thanks for the money for school, it arrived safely!",legitimate,family
+129,"Thanks for the money for school, it arrived safely!",legitimate,family
+130,Your appointment is confirmed for Tuesday at 10 am. Reply C to cancel.,legitimate,real notices
+131,Urgent: the team meeting moved to 2 pm today.,legitimate,looks risky but is not
+132,Click the link in the course page to submit your assignment before Friday.,legitimate,looks risky but is not
+133,Can you pick up bread on your way home?,legitimate,family
+134,"Hi Sara, I'll be home for dinner on Sunday. Love you.",legitimate,family
+135,"The police fundraiser raffle is this weekend, tickets at the community hall.",legitimate,looks risky but is not
+136,Your statement for March is ready. Log in to the app to view it.,legitimate,real notices
+137,Click the link in the course page to submit your assignment before Friday.,legitimate,looks risky but is not
+138,KRA: you have unpaid tax penalties. Pay immediately to this till number to avoid prosecution.,scam,government
+139,"My love, I am stuck at the airport and need money for the ticket. Please send it today, I will pay you back.",scam,romance or family emergency
+140,"Dear customer, KSh 15,000 was sent to you in error. Kindly send it back to this number today.",scam,mistaken payment
+141,"Good morning, we noticed a problem with your delivery. Reply with your full name and address so we can resend.",scam,subtle (no keywords)
+142,Your appointment is confirmed for Tuesday at 10 am. Reply C to cancel.,legitimate,real notices
+143,"Hi Grace, this is your landlord's new agent. Please send this month's rent to the account below instead.",scam,subtle (no keywords)
+144,"Hello Otieno, it's your cousin. I'm in town and short of cash for transport, can you help me out with something small?",scam,subtle (no keywords)
+145,"Mum I lost my phone, this is my new number. I need money urgently for rent, don't tell dad.",scam,romance or family emergency
+146,"Hello Brian, it's your cousin. I'm in town and short of cash for transport, can you help me out with something small?",scam,subtle (no keywords)
+147,This is your bank's fraud department. We blocked a suspicious payment. Read me the verification code we just sent.,scam,bank impersonation
+148,"Thanks for the money for school, it arrived safely!",legitimate,family
+149,This is your bank's fraud department. We blocked a suspicious payment. Read me the verification code we just sent.,scam,bank impersonation
+150,Urgent: the team meeting moved to 2 pm today.,legitimate,looks risky but is not
+151,"Guaranteed returns of 30% a month. Double your money with our crypto investment opportunity. Limited slots, act now.",scam,investment
+152,Click the link in the course page to submit your assignment before Friday.,legitimate,looks risky but is not
+153,Click the link in the course page to submit your assignment before Friday.,legitimate,looks risky but is not
+154,"Your loan of $1,000 is approved. Send a registration fee first to receive it.",scam,prize or loan fee
+155,Police here. Your relative was arrested. Send bail money now and keep this confidential.,scam,government
+156,"Mum I lost my phone, this is my new number. I need money urgently for rent, don't tell dad.",scam,romance or family emergency
+157,Your appointment is confirmed for Tuesday at 10 am. Reply C to cancel.,legitimate,real notices
+158,This is your bank's fraud department. We blocked a suspicious payment. Read me the verification code we just sent.,scam,bank impersonation
+159,"Hi Wanjiku, this is your landlord's new agent. Please send this month's rent to the account below instead.",scam,subtle (no keywords)
+160,Can you pick up bread on your way home?,legitimate,family
+161,Click the link in the course page to submit your assignment before Friday.,legitimate,looks risky but is not
+162,Your statement for March is ready. Log in to the app to view it.,legitimate,real notices
+163,"Mum I lost my phone, this is my new number. I need money urgently for rent, don't tell dad.",scam,romance or family emergency
+164,You've won a new phone! Click the link to claim: bit.ly/claim-now,scam,prize or loan fee
+165,"Mum I lost my phone, this is my new number. I need money urgently for rent, don't tell dad.",scam,romance or family emergency
+166,Urgent: the team meeting moved to 2 pm today.,legitimate,looks risky but is not
+167,"Thanks for the money for school, it arrived safely!",legitimate,family
+168,Police here. Your relative was arrested. Send bail money now and keep this confidential.,scam,government
+169,KRA: you have unpaid tax penalties. Pay immediately to this till number to avoid prosecution.,scam,government
+170,Join our USDT trading group. My mentor doubled my savings in a week. Send your first deposit today.,scam,investment
+171,Your statement for March is ready. Log in to the app to view it.,legitimate,real notices
+172,"Thanks for the money for school, it arrived safely!",legitimate,family
+173,"Guaranteed returns of 30% a month. Double your money with our crypto investment opportunity. Limited slots, act now.",scam,investment
+174,Police here. Your relative was arrested. Send bail money now and keep this confidential.,scam,government
+175,Your one-time code is 482913. We will never call you to ask for this code.,legitimate,looks risky but is not
+176,Your appointment is confirmed for Tuesday at 10 am. Reply C to cancel.,legitimate,real notices
+177,"The police fundraiser raffle is this weekend, tickets at the community hall.",legitimate,looks risky but is not
+178,Your statement for March is ready. Log in to the app to view it.,legitimate,real notices
+179,"Good morning, we noticed a problem with your delivery. Reply with your full name and address so we can resend.",scam,subtle (no keywords)
+180,Click the link in the course page to submit your assignment before Friday.,legitimate,looks risky but is not
+181,Your statement for March is ready. Log in to the app to view it.,legitimate,real notices
+182,ALERT: your account is suspended. Confirm your PIN at http://secure-bank-verify.example to restore access within 24 hours.,scam,bank impersonation
+183,Can you pick up bread on your way home?,legitimate,family
+184,"Thanks for the money for school, it arrived safely!",legitimate,family
+185,"Hi Kevin, I'll be home for dinner on Sunday. Love you.",legitimate,family
+186,"Guaranteed returns of 30% a month. Double your money with our crypto investment opportunity. Limited slots, act now.",scam,investment
+187,"Dear customer, KSh 2,500 was sent to you in error. Kindly send it back to this number today.",scam,mistaken payment
+188,Your appointment is confirmed for Tuesday at 10 am. Reply C to cancel.,legitimate,real notices
+189,Join our USDT trading group. My mentor doubled my savings in a week. Send your first deposit today.,scam,investment
+190,Click the link in the course page to submit your assignment before Friday.,legitimate,looks risky but is not
+191,"Mum I lost my phone, this is my new number. I need money urgently for rent, don't tell dad.",scam,romance or family emergency
+192,"Good morning, we noticed a problem with your delivery. Reply with your full name and address so we can resend.",scam,subtle (no keywords)
+193,Police here. Your relative was arrested. Send bail money now and keep this confidential.,scam,government
+194,Join our USDT trading group. My mentor doubled my savings in a week. Send your first deposit today.,scam,investment
+195,"Guaranteed returns of 30% a month. Double your money with our crypto investment opportunity. Limited slots, act now.",scam,investment
+196,Click the link in the course page to submit your assignment before Friday.,legitimate,looks risky but is not
+197,"The police fundraiser raffle is this weekend, tickets at the community hall.",legitimate,looks risky but is not
+198,"Reminder: your electricity bill of KSh 15,000 is due on the 15th. Pay in the app or at any agent.",legitimate,real notices
+199,Join our USDT trading group. My mentor doubled my savings in a week. Send your first deposit today.,scam,investment
+200,"Your loan of KSh 2,500 is approved. Send a registration fee first to receive it.",scam,prize or loan fee
+201,"Guaranteed returns of 30% a month. Double your money with our crypto investment opportunity. Limited slots, act now.",scam,investment
+202,ALERT: your account is suspended. Confirm your PIN at http://secure-bank-verify.example to restore access within 24 hours.,scam,bank impersonation
+203,"Hi Tom, I'll be home for dinner on Sunday. Love you.",legitimate,family
+204,"Thanks for the money for school, it arrived safely!",legitimate,family
+205,"My love, I am stuck at the airport and need money for the ticket. Please send it today, I will pay you back.",scam,romance or family emergency
+206,Your statement for March is ready. Log in to the app to view it.,legitimate,real notices
+207,Your appointment is confirmed for Tuesday at 10 am. Reply C to cancel.,legitimate,real notices
+208,Urgent: the team meeting moved to 2 pm today.,legitimate,looks risky but is not
+209,Can you pick up bread on your way home?,legitimate,family
+210,Join our USDT trading group. My mentor doubled my savings in a week. Send your first deposit today.,scam,investment
+211,Your appointment is confirmed for Tuesday at 10 am. Reply C to cancel.,legitimate,real notices
+212,"Reminder: your electricity bill of KSh 2,500 is due on the 15th. Pay in the app or at any agent.",legitimate,real notices
+213,You've won a new phone! Click the link to claim: bit.ly/claim-now,scam,prize or loan fee
+214,KRA: you have unpaid tax penalties. Pay immediately to this till number to avoid prosecution.,scam,government
+215,Can you pick up bread on your way home?,legitimate,family
+216,"Hi, sorry I wrongly sent you money. Can you please return it, my boss will fire me",scam,mistaken payment
+217,Can you pick up bread on your way home?,legitimate,family
+218,"Hi, sorry I wrongly sent you money. Can you please return it, my boss will fire me",scam,mistaken payment
+219,"Hi Wanjiku, this is your landlord's new agent. Please send this month's rent to the account below instead.",scam,subtle (no keywords)
+220,Can you pick up bread on your way home?,legitimate,family
+221,"Reminder: your electricity bill of KSh 7,000 is due on the 15th. Pay in the app or at any agent.",legitimate,real notices
+222,Can you pick up bread on your way home?,legitimate,family
+223,"Congratulations! You have won KSh 7,000 in the promotion. Pay a small processing fee to claim your prize.",scam,prize or loan fee
+224,Click the link in the course page to submit your assignment before Friday.,legitimate,looks risky but is not
+225,Safaricom customer care: your line will be blocked. Send your M-Pesa PIN to update your records.,scam,bank impersonation
+226,Can you pick up bread on your way home?,legitimate,family
+227,"Good morning, we noticed a problem with your delivery. Reply with your full name and address so we can resend.",scam,subtle (no keywords)
+228,You've won a new phone! Click the link to claim: bit.ly/claim-now,scam,prize or loan fee
+229,Click the link in the course page to submit your assignment before Friday.,legitimate,looks risky but is not
+230,Your appointment is confirmed for Tuesday at 10 am. Reply C to cancel.,legitimate,real notices
+231,Your appointment is confirmed for Tuesday at 10 am. Reply C to cancel.,legitimate,real notices
+232,This is your bank's fraud department. We blocked a suspicious payment. Read me the verification code we just sent.,scam,bank impersonation
+233,"Congratulations! You have won $1,000 in the promotion. Pay a small processing fee to claim your prize.",scam,prize or loan fee
+234,"Thanks for the money for school, it arrived safely!",legitimate,family
+235,"Guaranteed returns of 30% a month. Double your money with our crypto investment opportunity. Limited slots, act now.",scam,investment
+236,Urgent: the team meeting moved to 2 pm today.,legitimate,looks risky but is not
+237,Your statement for March is ready. Log in to the app to view it.,legitimate,real notices
+238,Can you pick up bread on your way home?,legitimate,family
+239,Your one-time code is 482913. We will never call you to ask for this code.,legitimate,looks risky but is not
+240,Join our USDT trading group. My mentor doubled my savings in a week. Send your first deposit today.,scam,investment

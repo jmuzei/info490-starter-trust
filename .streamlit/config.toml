@@ -1,0 +1,10 @@
+# Colours and look of your app (no-code route: change the colour codes)
+[theme]
+primaryColor = "#C84B10"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F2F4F8"
+textColor = "#13294B"
+font = "sans serif"
+
+[browser]
+gatherUsageStats = false
